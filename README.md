@@ -7,8 +7,8 @@
 安装预构建的版本包：
 
 ```sh
-gh release download v0.9.2 --repo WorldOfOrbcraft/orbcraft --pattern '*.tgz'
-bun add ./dajiaohuang-orbcraft-0.9.2.tgz
+gh release download v0.11.0 --repo WorldOfOrbcraft/orbcraft --pattern '*.tgz'
+bun add ./dajiaohuang-orbcraft-0.11.0.tgz
 ```
 
 核心投影、地形计算、编辑和模拟可直接使用。以下功能需要在宿主一并安装对应依赖。
@@ -77,7 +77,7 @@ LOD、批量点与可嵌入 PlanetObject。相机、地形、矢量与图层由�
 大陆漂移是欧拉极刚性运动学；扩散是地形平滑，不是地幔或气候求解器。
 外部引擎按自身能力桥接，不能假定所有后端能力相同。
 
-公开接口和单位见 [集成契约](docs/integration-contract.md)，
+公开接口和单位见 [集成契约](https://github.com/WorldOfOrbcraft/orbcraft/blob/v0.11.0/docs/integration-contract.md)，
 气态模块见 [气态巨星](docs/gas-giants.md)，
 来源见 [迁移记录](docs/migration.md) 与 [抽取哈希](docs/extraction.json)。
 魔兽和战锤各有四块原创示意陆地、地点与可编辑地形。[世设包来源](docs/fantasy-worlds.md)
